@@ -1,4 +1,4 @@
-namespace PetCare.Forms.Admin
+﻿namespace PetCare.Forms.Admin
 {
     partial class AdminDashboard
     {

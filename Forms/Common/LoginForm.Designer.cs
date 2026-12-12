@@ -1,4 +1,4 @@
-namespace PetCare.Forms.Common
+﻿namespace PetCare.Forms.Common
 {
     partial class LoginForm
     {

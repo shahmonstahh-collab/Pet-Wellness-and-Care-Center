@@ -1,4 +1,4 @@
-namespace PetCare.Forms.Vet
+﻿namespace PetCare.Forms.Vet
 {
     partial class VetAppointmentsForm
     {

@@ -1,4 +1,4 @@
--- Run in a new PetCare database. Additional tables will be added with their forms.
+﻿-- Run in a new PetCare database. Additional tables will be added with their forms.
 CREATE TABLE dbo.Users
 (
     UserId int IDENTITY(1,1) NOT NULL PRIMARY KEY,
