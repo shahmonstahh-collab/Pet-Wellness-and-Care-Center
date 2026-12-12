@@ -1,0 +1,6 @@
+bin/
+obj/
+.vs/
+*.mdf
+*.ldf
+*.user
